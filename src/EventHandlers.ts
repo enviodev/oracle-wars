@@ -17,7 +17,6 @@ indexer.onEvent(
       updatedAt: event.params.updatedAt,
       nativeTokenUsed: nativeTokenUsed,
       feedAddress: event.srcAddress,
-      chainId: event.chainId,
     };
 
     context.AccessControlledOCR2Aggregator_AnswerUpdated.set(entity);
