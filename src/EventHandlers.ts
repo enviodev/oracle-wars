@@ -1,7 +1,7 @@
 /*
  * Please refer to https://docs.envio.dev for a thorough guide on all Envio indexer features
  */
-import { indexer, AccessControlledOCR2Aggregator, AccessControlledOCR2Aggregator_AnswerUpdated, TransparentUpgradeableProxy, TransparentUpgradeableProxy_ValueUpdate } from "envio";
+import { indexer, AccessControlledOCR2Aggregator_AnswerUpdated, TransparentUpgradeableProxy_ValueUpdate } from "envio";
 
 indexer.onEvent(
   { contract: "AccessControlledOCR2Aggregator", event: "AnswerUpdated" },
